@@ -1,3 +1,17 @@
+# 2018-02-09
+
+## Vad har jag gjort?
+
+* Jag har försökt att använda Javascript på min webbsida för att göra en animation.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig lite om hur Javascript fungerar, men det var lite svårt i början att förstå eftersom att jag inte var här när vi hade genomgång på det.
+
+## Vad ska du göra nästa gång?
+
+* Fortsätta på min animation och sedan komma på ett bra färgtema där alla färger passar bra tillsammans.
+
 # 2018-02-02
 
 ## Vad har jag gjort?
