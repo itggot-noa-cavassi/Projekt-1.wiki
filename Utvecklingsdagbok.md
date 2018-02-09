@@ -1,3 +1,18 @@
+# 2018-02-02
+
+## Vad har jag gjort?
+
+* Jag var sjuk.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Jag var sjuk.
+
+## Vad ska du göra nästa gång?
+
+* Fortsätta på min webbsida.
+
+
 # 2018-01-19
 
 ## Vad har jag gjort?
