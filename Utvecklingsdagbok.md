@@ -1,3 +1,17 @@
+# 2018-01-19
+
+## Vad har jag gjort?
+
+* Jag har använd Javascript i min kod och har börjat att ladda upp några bilder på min hemsida. Det var inte den mest effektiva lektionen om man kollar på vad jag har fått gjort, utan den var mer lärorik av sig.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig lite mer om Javascript, men skulle fortfarande behöva träna mer på det för att kunna det helt och hållet. Javascript är ganska svårt för mig men det blir enklare och enklare för varje gång som jag övar på det.
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska man vara klar, och därmed kommer jag att få jobba hemma med det här projektet.
+
 # 2018-02-09
 
 ## Vad har jag gjort?
