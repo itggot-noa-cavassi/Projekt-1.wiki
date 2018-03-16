@@ -1,3 +1,17 @@
+# 2018-03-16
+
+## Vad har jag gjort?
+
+* Jag har lagt in en Javascript animation på min sida. Animationen är en meny som tonar sig ut från sidans kant och har några olika menyval. 
+
+## Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig hur man gör en Javascript animation och har nu även lagt in den på min hemsida. Mina kunskaper inom html/css/Javascript har även ökat den här lektionen då jag har varit mycket produktiv. Alltså en lärorik lektion.
+
+## Vad ska du göra nästa gång?
+
+* Nästa gång ska jag lägga in länkar i min sida och förbättra min animation.
+
 # 2018-03-02
 
 ## Vad har jag gjort?
